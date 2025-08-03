@@ -1,0 +1,495 @@
+{
+  "groupName": "Slots Update",
+  "timestamp": "2025-07-01T21:58:20.997Z",
+  "hourlyConfig": {
+    "totalHours": 9,
+    "participantsPerHourRange": "3-4",
+    "randomizedOrder": true,
+    "randomizedTimes": true,
+    "hourlyCycleDuration": "1h 0m 0s",
+    "totalProcessTime": "9h 0m 0s"
+  },
+  "totalToProcess": 29,
+  "successCount": 29,
+  "failCount": 0,
+  "alreadyRemovedCount": 0,
+  "notificationsSent": 0,
+  "notificationsEnabled": false,
+  "results": [
+    {
+      "number": "+919620598105",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 1,
+      "minutesIntoHour": 12
+    },
+    {
+      "number": "+916304896656",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 1,
+      "minutesIntoHour": 16
+    },
+    {
+      "number": "+919869068052",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 1,
+      "minutesIntoHour": 20
+    },
+    {
+      "number": "+918434628554",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 1,
+      "minutesIntoHour": 22
+    },
+    {
+      "number": "+919922997595",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 2,
+      "minutesIntoHour": 13
+    },
+    {
+      "number": "+918886012147",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 2,
+      "minutesIntoHour": 17
+    },
+    {
+      "number": "+919104135696",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 2,
+      "minutesIntoHour": 42
+    },
+    {
+      "number": "+919106342402",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 2,
+      "minutesIntoHour": 52
+    },
+    {
+      "number": "+918886204052",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 3,
+      "minutesIntoHour": 5
+    },
+    {
+      "number": "+919573578117",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 3,
+      "minutesIntoHour": 8
+    },
+    {
+      "number": "+918602882582",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 3,
+      "minutesIntoHour": 17
+    },
+    {
+      "number": "+919677220447",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 4,
+      "minutesIntoHour": 1
+    },
+    {
+      "number": "+919080823684",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 4,
+      "minutesIntoHour": 26
+    },
+    {
+      "number": "+919840203712",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 4,
+      "minutesIntoHour": 34
+    },
+    {
+      "number": "+917013148821",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 4,
+      "minutesIntoHour": 48
+    },
+    {
+      "number": "+917396010631",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 5,
+      "minutesIntoHour": 1
+    },
+    {
+      "number": "+917842914419",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 5,
+      "minutesIntoHour": 37
+    },
+    {
+      "number": "+918447302789",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 5,
+      "minutesIntoHour": 49
+    },
+    {
+      "number": "+916381022369",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 6,
+      "minutesIntoHour": 24
+    },
+    {
+      "number": "+917794917971",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 6,
+      "minutesIntoHour": 28
+    },
+    {
+      "number": "+918939268106",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 6,
+      "minutesIntoHour": 36
+    },
+    {
+      "number": "+917036287737",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 6,
+      "minutesIntoHour": 43
+    },
+    {
+      "number": "+918592054229",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 7,
+      "minutesIntoHour": 2
+    },
+    {
+      "number": "+919591750623",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 7,
+      "minutesIntoHour": 4
+    },
+    {
+      "number": "+918660898174",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 7,
+      "minutesIntoHour": 26
+    },
+    {
+      "number": "+918087206980",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 8,
+      "minutesIntoHour": 20
+    },
+    {
+      "number": "+919567999060",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 8,
+      "minutesIntoHour": 43
+    },
+    {
+      "number": "+916355994277",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 8,
+      "minutesIntoHour": 45
+    },
+    {
+      "number": "+916304297181",
+      "status": "removed",
+      "notificationSent": false,
+      "hour": 9,
+      "minutesIntoHour": 9
+    }
+  ],
+  "notInGroup": [
+    "+917660895518",
+    "+917979909559",
+    "+919080634763",
+    "+919916338785"
+  ],
+  "hourlyDetails": [
+    {
+      "hourNumber": 1,
+      "participants": [
+        "+919620598105",
+        "+916304896656",
+        "+919869068052",
+        "+918434628554"
+      ],
+      "participantCount": 4,
+      "randomTimes": [
+        1,
+        12,
+        42,
+        53
+      ],
+      "participantSchedule": [
+        {
+          "phoneNumber": "+919620598105",
+          "scheduledMinute": 1
+        },
+        {
+          "phoneNumber": "+916304896656",
+          "scheduledMinute": 12
+        },
+        {
+          "phoneNumber": "+919869068052",
+          "scheduledMinute": 42
+        },
+        {
+          "phoneNumber": "+918434628554",
+          "scheduledMinute": 53
+        }
+      ]
+    },
+    {
+      "hourNumber": 2,
+      "participants": [
+        "+919922997595",
+        "+918886012147",
+        "+919104135696",
+        "+919106342402"
+      ],
+      "participantCount": 4,
+      "randomTimes": [
+        0,
+        52,
+        54,
+        56
+      ],
+      "participantSchedule": [
+        {
+          "phoneNumber": "+919922997595",
+          "scheduledMinute": 0
+        },
+        {
+          "phoneNumber": "+918886012147",
+          "scheduledMinute": 52
+        },
+        {
+          "phoneNumber": "+919104135696",
+          "scheduledMinute": 54
+        },
+        {
+          "phoneNumber": "+919106342402",
+          "scheduledMinute": 56
+        }
+      ]
+    },
+    {
+      "hourNumber": 3,
+      "participants": [
+        "+918886204052",
+        "+919573578117",
+        "+918602882582"
+      ],
+      "participantCount": 3,
+      "randomTimes": [
+        21,
+        24,
+        47
+      ],
+      "participantSchedule": [
+        {
+          "phoneNumber": "+918886204052",
+          "scheduledMinute": 21
+        },
+        {
+          "phoneNumber": "+919573578117",
+          "scheduledMinute": 24
+        },
+        {
+          "phoneNumber": "+918602882582",
+          "scheduledMinute": 47
+        }
+      ]
+    },
+    {
+      "hourNumber": 4,
+      "participants": [
+        "+919677220447",
+        "+919080823684",
+        "+919840203712",
+        "+917013148821"
+      ],
+      "participantCount": 4,
+      "randomTimes": [
+        32,
+        40,
+        42,
+        48
+      ],
+      "participantSchedule": [
+        {
+          "phoneNumber": "+919677220447",
+          "scheduledMinute": 32
+        },
+        {
+          "phoneNumber": "+919080823684",
+          "scheduledMinute": 40
+        },
+        {
+          "phoneNumber": "+919840203712",
+          "scheduledMinute": 42
+        },
+        {
+          "phoneNumber": "+917013148821",
+          "scheduledMinute": 48
+        }
+      ]
+    },
+    {
+      "hourNumber": 5,
+      "participants": [
+        "+917396010631",
+        "+917842914419",
+        "+918447302789"
+      ],
+      "participantCount": 3,
+      "randomTimes": [
+        14,
+        20,
+        42
+      ],
+      "participantSchedule": [
+        {
+          "phoneNumber": "+917396010631",
+          "scheduledMinute": 14
+        },
+        {
+          "phoneNumber": "+917842914419",
+          "scheduledMinute": 20
+        },
+        {
+          "phoneNumber": "+918447302789",
+          "scheduledMinute": 42
+        }
+      ]
+    },
+    {
+      "hourNumber": 6,
+      "participants": [
+        "+916381022369",
+        "+917794917971",
+        "+918939268106",
+        "+917036287737"
+      ],
+      "participantCount": 4,
+      "randomTimes": [
+        7,
+        37,
+        43,
+        52
+      ],
+      "participantSchedule": [
+        {
+          "phoneNumber": "+916381022369",
+          "scheduledMinute": 7
+        },
+        {
+          "phoneNumber": "+917794917971",
+          "scheduledMinute": 37
+        },
+        {
+          "phoneNumber": "+918939268106",
+          "scheduledMinute": 43
+        },
+        {
+          "phoneNumber": "+917036287737",
+          "scheduledMinute": 52
+        }
+      ]
+    },
+    {
+      "hourNumber": 7,
+      "participants": [
+        "+918592054229",
+        "+919591750623",
+        "+918660898174"
+      ],
+      "participantCount": 3,
+      "randomTimes": [
+        26,
+        28,
+        49
+      ],
+      "participantSchedule": [
+        {
+          "phoneNumber": "+918592054229",
+          "scheduledMinute": 26
+        },
+        {
+          "phoneNumber": "+919591750623",
+          "scheduledMinute": 28
+        },
+        {
+          "phoneNumber": "+918660898174",
+          "scheduledMinute": 49
+        }
+      ]
+    },
+    {
+      "hourNumber": 8,
+      "participants": [
+        "+918087206980",
+        "+919567999060",
+        "+916355994277"
+      ],
+      "participantCount": 3,
+      "randomTimes": [
+        14,
+        16,
+        34
+      ],
+      "participantSchedule": [
+        {
+          "phoneNumber": "+918087206980",
+          "scheduledMinute": 14
+        },
+        {
+          "phoneNumber": "+919567999060",
+          "scheduledMinute": 16
+        },
+        {
+          "phoneNumber": "+916355994277",
+          "scheduledMinute": 34
+        }
+      ]
+    },
+    {
+      "hourNumber": 9,
+      "participants": [
+        "+916304297181"
+      ],
+      "participantCount": 1,
+      "randomTimes": [
+        34
+      ],
+      "participantSchedule": [
+        {
+          "phoneNumber": "+916304297181",
+          "scheduledMinute": 34
+        }
+      ]
+    }
+  ]
+}
